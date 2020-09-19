@@ -1,4 +1,4 @@
-* [🇩🇪 Anleitung](Anleitung-de)
+* [🇩🇪 Anleitung](Anleitung)
 * 🇬🇧 Manual
 * 🇮🇹 Instruzione
 * 🇫🇷 Instruction
