@@ -1,3 +1,3 @@
 Das sieht man zu Beginn.
 
-<img src="pictures/satellite.png" height="50%" alt="Satelliten Bildschirm">
+<img src="pictures/satellite.png" width="50%" alt="Satelliten Bildschirm">
