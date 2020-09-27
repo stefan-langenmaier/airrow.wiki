@@ -2,7 +2,7 @@
 
 <img src="https://i.imgur.com/LXIuVeH.jpg" width="50%" />
 
-Wenn du dich frägst was ist mit der Benutzeroberfläche los, dann hier einmal durchlesen.
+Hier folgt eine kurze Erklärung der Benutzeroberfläche von ärro. 
 
 1. [🛰️ Berechtigung](Berechtigung)
 1. [🧭👣 Kompass Kalibrierung](Kompass-Kalibrierung)
