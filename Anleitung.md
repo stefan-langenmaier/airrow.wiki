@@ -4,7 +4,7 @@
 
 Wenn du dich frägst was ist mit der Benutzeroberfläche los, dann hier einmal durchlesen.
 
-1. [🛰️ Satelliten Bildschirm](Satelliten_Bildschirm)
+1. [🛰️ Satelliten Bildschirm](Satelliten Bildschirm)
 1. Kompass-Fuss Bildschirm
 1. Ärro Bildschirm
 1. Ziel Bildschirm
