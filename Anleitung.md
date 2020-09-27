@@ -4,7 +4,7 @@
 
 Wenn du dich frägst was ist mit der Benutzeroberfläche los, dann hier einmal durchlesen.
 
-1. [🛰️ Berechtigung](Satelliten-Bildschirm)
+1. [🛰️ Berechtigung](Berechtigung)
 1. [🧭👣 Kompass Kalibrierung](Kompass-Kalibrierung)
 1. [🎯^🗣️ Navigations](Navigation)
 1. [🏁 Ziel](Ziel)
