@@ -1,2 +1,2 @@
 
-![Satelliten Bildschirm](/pictures/satellite.png)
+![Satelliten Bildschirm](pictures/satellite.png)
