@@ -1,2 +1,2 @@
 
-<img src="pictures/satellite.png" height="50vh" alt="Satelliten Bildschirm">
+<img src="pictures/satellite.png" height="100px" alt="Satelliten Bildschirm">
