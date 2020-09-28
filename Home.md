@@ -1,5 +1,5 @@
 * [🇩🇪 Anleitung](Anleitung)
-* 🇬🇧 Manual
+* [🇬🇧 Manual](Manual)
 * 🇮🇹 Instruzioni
 * 🇫🇷 Mode d'emploi
 
