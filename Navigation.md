@@ -8,4 +8,4 @@ Den eigenen Status kann man in die Sprechblase eigeben, wofür nur Emojis zur Ve
 
 Tipp: Falls die Emojiauswahl nicht direkt angezeigt wird, muss der Sendeknopf zwei Sekunden lang gedrückt werden.
 
-<img src="pictures/navigation-active.png" width="50%" alt="Satelliten Bildschirm">
+<img src="pictures/search.png" width="50%" alt="Satelliten Bildschirm">
