@@ -5,5 +5,5 @@ Schaut die [Ärro](https://ärro.de) Oberfläche aus wie eine ...?
 Falls dich die Bedienung verwirrt und frägst **was** geht hier vor sich, dann lies bitte weiter!
 
 1. [🛰️ Berechtigung](Berechtigung)
-1. [🎯^🗣️ Navigations](Navigation)
+1. [🎯^🗣️ Navigation](Navigation)
 1. [🏁 Ziel](Ziel)
