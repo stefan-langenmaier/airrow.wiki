@@ -5,3 +5,5 @@
 
 [Impressum](Impressum)
 
+[Legal](Legal)
+
