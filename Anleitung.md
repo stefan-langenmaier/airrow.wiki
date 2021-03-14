@@ -10,5 +10,5 @@ Falls dich die Bedienung verwirrt und frägst **was** geht hier vor sich, dann l
 
 ## Tipps
 
-* [🤖 Android](Android_De)
-* [🍏 Apple](Apple_De)
+* [🤖 Android](Android-De)
+* [🍏 Apple](Apple-De)
