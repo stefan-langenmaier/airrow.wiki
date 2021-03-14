@@ -6,7 +6,11 @@ Falls dich die Bedienung verwirrt und frägst **was** geht hier vor sich, dann l
 
 1. [🛰️ Berechtigung](Berechtigung)
 1. [🎯^🗣️ Navigation](Navigation)
+  1. [☁️⬆️ Upload](Upload-De)
 1. [🏁 Ziel](Ziel)
+  1. [🚫👎👍 Bewertung](Rating)
+1. [📊 Persönlich](Personal-De)
+1. [🗺️ POIs](POI-De)
 
 ## Tipps
 
