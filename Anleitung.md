@@ -7,3 +7,8 @@ Falls dich die Bedienung verwirrt und frägst **was** geht hier vor sich, dann l
 1. [🛰️ Berechtigung](Berechtigung)
 1. [🎯^🗣️ Navigation](Navigation)
 1. [🏁 Ziel](Ziel)
+
+## Tipps
+
+* [🤖 Android](Android_De)
+* [🍏 Apple](Apple_De)
