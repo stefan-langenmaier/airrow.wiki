@@ -1,2 +1,2 @@
 * [🇩🇪 Datenschutzerklärung](GDPR-De)
-* [🇩🇪 Nutzungserklärung](EULA-De)
+* [🇩🇪 Nutzungsbedingungen](EULA-De)
