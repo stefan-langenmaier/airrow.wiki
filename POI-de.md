@@ -1,11 +1,5 @@
-Hier kannst du in der oberen Tabelle sehen
+Hier siehst du eine Auflistung aller Punkte die du auf der Karte markiert hast.
 
-* wieviele Wegpunkte von dir schon registriert wurden
-* wieviele eigene Punkte du markiert/hochgeladen hast
-* wieviele andere Punkt du berwertet hast
+Einzelne Punkte kannst du hier auch wieder entfernen.
 
-Darunter kannst du deinen Benutzer löschen, dazu zuerst den Haken setzen.
-
-In der Statuszeile ist deine Referenz-Id, diese kannst du mit anderen austauschen um die eindeutig zu identifizieren.
-
-<img src="pictures/personal.png" width="50%" alt="Persönlich">
+<img src="pictures/pois.png" width="50%" alt="POIs">
